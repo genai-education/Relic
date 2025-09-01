@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>RELIC</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div id="game-container">
+        <!-- Main Menu -->
+        <div id="main-menu" class="screen">
+            <h1>Relic</h1>
+            <button id="start-game">Start Game</button>
+            <button id="settings">Settings</button>
+            <div id="high-scores">
+                <h2>High Scores</h2>
+                <ul id="scores-list"></ul>
+            </div>
+        </div>
+
+        <!-- Game Screen -->
+        <div id="game-screen" class="screen hidden">
+            <!-- Background Container -->
+            <div id="background-container">
+                <!-- Stars and nebulae will be generated here -->
+            </div>
+
+            <!-- Game Elements -->
+            <div id="game-elements">
+                <div id="player"></div>
+                <div id="enemies-container"></div>
+                <div id="projectiles-container"></div>
+                <div id="power-ups-container"></div>
+                <div id="particles-container"></div>
+                <div id="effects-container"></div>
+                <div id="notifications-container"></div>
+            </div>
+
+            <!-- HUD -->
+            <div id="hud">
+                <div id="score">Score: <span id="score-value">0</span></div>
+                <div id="health">Health: <span id="health-value">100</span></div>
+                <div id="wave">Wave: <span id="wave-value">1</span></div>
+                <div id="power-ups"></div>
+                <div id="power-up-notification" class="hidden"></div>
+            </div>
+
+            <!-- Pause Menu -->
+            <div id="pause-menu" class="screen hidden">
+                <h2>Paused</h2>
+                <button id="resume">Resume</button>
+                <button id="settings-pause">Settings</button>
+                <button id="exit-to-menu">Exit to Menu</button>
+            </div>
+        </div>
+
+        <!-- Settings Screen -->
+        <div id="settings-screen" class="screen hidden">
+            <h2>Settings</h2>
+            <div class="setting">
+                <label for="sound-volume">Sound Volume</label>
+                <input type="range" id="sound-volume" min="0" max="100" value="50">
+            </div>
+            <div class="setting">
+                <label for="music-volume">Music Volume</label>
+                <input type="range" id="music-volume" min="0" max="100" value="50">
+            </div>
+            <div class="setting">
+                <label for="visual-effects">Visual Effects</label>
+                <select id="visual-effects">
+                    <option value="high">High</option>
+                    <option value="medium">Medium</option>
+                    <option value="low">Low</option>
+                </select>
+            </div>
+            <button id="back">Back</button>
+        </div>
+
+        <!-- Game Over Screen -->
+        <div id="game-over" class="screen hidden">
+            <h2>Game Over</h2>
+            <div id="final-score">Final Score: <span id="final-score-value">0</span></div>
+            <button id="retry">Retry</button>
+            <button id="exit-game-over">Exit to Menu</button>
+        </div>
+    </div>
+
+    <!-- Load game logic -->
+    <script src="game.js"></script>
+</body>
+</html> 
